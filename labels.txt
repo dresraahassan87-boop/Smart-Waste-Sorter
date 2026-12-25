@@ -1,6 +1,0 @@
-0 Recyclable Trash Metal
-1 Unrecyclable Trash
-2 Recyclable Trash Plastic
-3 Recyclable Trash Paper
-4 Recyclable Trash Organic
-5 Recyclable Trash Hazardous
